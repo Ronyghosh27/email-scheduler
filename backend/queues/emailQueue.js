@@ -8,7 +8,7 @@ const emailQueue = new Queue("email-queue", {
         attempts: 3,
         backoff: {
             type: "exponential",
-            delay: 5000
+            delay: 6000
         }
     }
 });
