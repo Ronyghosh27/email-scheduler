@@ -8,7 +8,7 @@ import {
   resetPassword,
 } from '../services/authService'
 
-function LoginPage() {
+function LoginPage({ onExploreDemo }) {
   const [mode, setMode] = useState('login')
   const [showPassword, setShowPassword] = useState(false)
   const [showConfirmPassword, setShowConfirmPassword] = useState(false)
@@ -294,6 +294,14 @@ function LoginPage() {
             >
               Continue with Google
             </button>
+            <button
+  type="button"
+  onClick={onExploreDemo}
+  className="mt-3 flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 text-sm font-semibold text-indigo-700 transition-colors hover:bg-indigo-100"
+>
+  <Eye size={18} />
+  Explore interactive demo
+</button>
 
             <p className="mt-7 text-center text-sm text-slate-500">
               New to MailFlow?{' '}
